@@ -2,27 +2,128 @@
   "$schema": "./registry.schema.json",
   "name": "pi",
   "homepage": "https://github.com/boadij/pi",
-  "description": "Small Pi Coding Agent extensions and skills with narrow responsibilities.",
+  "description": "Open-source extensions, skills and tools for the Pi coding agent.",
+  "verifiedOn": "2026-12-11",
   "items": [
     {
-      "name": "pi-downshift",
-      "displayName": "Downshift",
-      "type": "extension",
-      "repo": "https://github.com/boadij/pi-downshift",
-      "install": "pi install npm:pi-downshift",
-      "category": "cost-control",
-      "summary": "Starts strong, preserves context, then switches to a cheaper model when context pressure crosses a threshold.",
-      "status": "active"
+      "id": 1360088071,
+      "name": "pi-herdsman",
+      "repo": "https://github.com/boadij/pi-herdsman",
+      "types": [
+        "extension",
+        "skill"
+      ],
+      "summary": "Asynchronous Pi subagents and agent fleet orchestration for parallel coding agents with nested delegation, background work, and supervision in herdr.",
+      "stars": 254,
+      "archived": false,
+      "packageName": "pi-herdsman",
+      "sourceVersion": "0.58.7"
     },
     {
+      "id": 1478487102,
+      "name": "pi-bots",
+      "repo": "https://github.com/boadij/pi-bots",
+      "types": [
+        "extension"
+      ],
+      "summary": "Turn any Pi session into an addressable bot.",
+      "stars": 6,
+      "archived": false,
+      "packageName": "pi-bots",
+      "sourceVersion": "0.8.0"
+    },
+    {
+      "id": 1404850668,
+      "name": "pi-file",
+      "repo": "https://github.com/boadij/pi-file",
+      "types": [
+        "extension"
+      ],
+      "summary": "Create temporary Markdown files from Pi command text and embed them in the input editor.",
+      "stars": 3,
+      "archived": false,
+      "packageName": "pi-file",
+      "sourceVersion": "0.1.2"
+    },
+    {
+      "id": 1256549837,
+      "name": "pi-downshift",
+      "repo": "https://github.com/boadij/pi-downshift",
+      "types": [
+        "extension"
+      ],
+      "summary": "Start premium. Finish cheap. Downshift cuts long Pi Coding Agent session costs by switching from your premium model to an economy model when context gets expensive.",
+      "stars": 0,
+      "archived": false,
+      "packageName": "pi-downshift",
+      "sourceVersion": "0.6.2",
+      "status": "inactive"
+    },
+    {
+      "id": 1355256991,
+      "name": "pi-insert",
+      "repo": "https://github.com/boadij/pi-insert",
+      "types": [
+        "extension"
+      ],
+      "summary": "Paste large text into Pi as temporary files with Embed/Reference control and optional labels.",
+      "stars": 0,
+      "archived": false,
+      "packageName": "pi-insert",
+      "sourceVersion": "0.4.2"
+    },
+    {
+      "id": 1263002179,
       "name": "pi-killswitch",
-      "displayName": "Killswitch",
-      "type": "extension",
       "repo": "https://github.com/boadij/pi-killswitch",
-      "install": "pi install pi-killswitch",
-      "category": "run-control",
-      "summary": "Requests wrap-up or kills a run when context-budget thresholds are reached.",
-      "status": "active"
+      "types": [
+        "extension"
+      ],
+      "summary": "Keep Pi runs controlled with automatic context-budget wrap-up and kill thresholds.",
+      "stars": 0,
+      "archived": false,
+      "packageName": "pi-killswitch",
+      "sourceVersion": "0.2.2",
+      "status": "inactive"
+    },
+    {
+      "id": 1444936543,
+      "name": "pi-operator",
+      "repo": "https://github.com/boadij/pi-operator",
+      "types": [
+        "extension"
+      ],
+      "summary": "A separate, attached conversation for a busy Pi session",
+      "stars": 0,
+      "archived": false,
+      "packageName": "pi-operator",
+      "sourceVersion": "0.0.0"
+    },
+    {
+      "id": 1405803028,
+      "name": "pi-ref",
+      "repo": "https://github.com/boadij/pi-ref",
+      "types": [
+        "extension"
+      ],
+      "summary": "Expand local file references in Pi context and skill files.",
+      "stars": 0,
+      "archived": false,
+      "packageName": "pi-ref",
+      "sourceVersion": "0.2.0"
+    },
+    {
+      "id": 1367683555,
+      "name": "pi-session-inspector",
+      "repo": "https://github.com/boadij/pi-session-inspector",
+      "types": [
+        "extension"
+      ],
+      "summary": "Branch-aware, bounded Pi session inspection tool",
+      "stars": 0,
+      "archived": false,
+      "packageName": "pi-session-inspector",
+      "sourceVersion": "0.4.0"
     }
   ]
 }

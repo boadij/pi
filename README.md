@@ -1,21 +1,34 @@
 # Pi
 
-Small Pi Coding Agent extensions and skills with narrow responsibilities.
+Open-source extensions, skills and tools for the [Pi coding agent](https://github.com/earendil-works/pi). Each project is developed and released independently.
 
-This repo is the index for Pi-related extensions, skills, and conventions. Extension implementations stay in their own repositories. Small skills can live directly in `skills/` until they need their own package or release flow.
+## Projects
 
-## Extensions
+<!-- BEGIN PI PROJECTS -->
 
-| Name | Responsibility | Install |
-|---|---|---|
-| [Downshift](https://github.com/boadij/pi-downshift) | Starts strong, preserves context, then switches to a cheaper model when context pressure crosses a threshold. | `pi install npm:pi-downshift` |
-| [Killswitch](https://github.com/boadij/pi-killswitch) | Requests wrap-up or kills a run when context-budget thresholds are reached. | `pi install pi-killswitch` |
+**9 projects · 263 GitHub stars**
+
+| Project | Description | Type | Stars | Status |
+| --- | --- | --- | ---: | --- |
+| [pi-herdsman](https://github.com/boadij/pi-herdsman) | Asynchronous Pi subagents and agent fleet orchestration for parallel coding agents with nested delegation, background work, and supervision in herdr. | extension, skill | 254 |  |
+| [pi-bots](https://github.com/boadij/pi-bots) | Turn any Pi session into an addressable bot. | extension | 6 |  |
+| [pi-file](https://github.com/boadij/pi-file) | Create temporary Markdown files from Pi command text and embed them in the input editor. | extension | 3 |  |
+| [pi-downshift](https://github.com/boadij/pi-downshift) | Start premium. Finish cheap. Downshift cuts long Pi Coding Agent session costs by switching from your premium model to an economy model when context gets expensive. | extension | 0 | inactive |
+| [pi-insert](https://github.com/boadij/pi-insert) | Paste large text into Pi as temporary files with Embed/Reference control and optional labels. | extension | 0 |  |
+| [pi-killswitch](https://github.com/boadij/pi-killswitch) | Keep Pi runs controlled with automatic context-budget wrap-up and kill thresholds. | extension | 0 | inactive |
+| [pi-operator](https://github.com/boadij/pi-operator) | A separate, attached conversation for a busy Pi session | extension | 0 |  |
+| [pi-ref](https://github.com/boadij/pi-ref) | Expand local file references in Pi context and skill files. | extension | 0 |  |
+| [pi-session-inspector](https://github.com/boadij/pi-session-inspector) | Branch-aware, bounded Pi session inspection tool | extension | 0 |  |
+
+Last verified: 2026-12-11 (UTC).
+
+<!-- END PI PROJECTS -->
+
+For installation and documentation, see the individual project repositories.
 
 ## Skills
 
-Skills live in [`skills/`](./skills/).
-
-A separate repo is only needed when a skill grows into a package, needs its own release flow, or has enough surface area to justify independent issues and docs.
+Small local skills can live in [`skills/`](./skills/).
 
 ## Design rules
 
@@ -28,27 +41,11 @@ A separate repo is only needed when a skill grows into a package, needs its own 
 
 ## Registry
 
-Machine-readable metadata lives in [`registry.json`](./registry.json).
+[`registry.json`](./registry.json) is generated from public repositories owned by `boadij`. Projects declare Pi resources in `package.json`, use the `pi-package` keyword, or opt in with the `pi-project` GitHub topic. Forks and private repositories are excluded. Projects are ranked by GitHub stars, then by name. Source versions are not published release versions. [`overrides.json`](./overrides.json) holds intentional maintenance designations keyed by stable GitHub repository ID. Archived status takes precedence. The date advances on changes or after seven days of successful verification.
 
-The registry is intentionally small. It exists so future scripts, docs, installers, or catalog pages can read the same source of truth without scraping this README.
+Run `node generate.mjs` to refresh and `node --test` to check. The scheduled workflow validates the schema before publishing both outputs. Do not edit the generated project section or registry by hand. The profile consumes the same marked section.
 
 ## Templates
 
-Use the templates in [`templates/`](./templates/) when adding a new extension or skill:
-
 - [`templates/extension.md`](./templates/extension.md)
 - [`templates/skill.md`](./templates/skill.md)
-
-## Current shape
-
-```text
-README.md
-registry.json
-registry.schema.json
-skills/
-  README.md
-templates/
-  extension.md
-  skill.md
-LICENSE
-```
